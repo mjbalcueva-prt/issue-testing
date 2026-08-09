@@ -1,3 +1,3 @@
 # init work
 
-## implemented auth
+## Implemented Auth
